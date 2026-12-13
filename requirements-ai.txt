@@ -1,0 +1,2 @@
+# SDK Python officiel Groq — évite la dépendance native jiter du SDK OpenAI
+groq>=1.7.0,<2.0.0

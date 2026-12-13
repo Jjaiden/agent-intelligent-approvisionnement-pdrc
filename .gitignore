@@ -1,0 +1,27 @@
+﻿# Environnements Python
+.venv/
+venv/
+
+# Variables et secrets
+.env
+.env.*
+!.env.example
+
+# Cache Python et outils
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Données locales et fichiers générés
+data/
+logs/
+reports/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Secrets Streamlit
+.streamlit/secrets.toml

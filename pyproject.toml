@@ -1,0 +1,10 @@
+[project]
+name = "agent-approvisionnement-pdrc"
+version = "1.2.9"
+description = "Agent intelligent de suivi des procédures d'approvisionnement PDRC — prototype académique stabilisé"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

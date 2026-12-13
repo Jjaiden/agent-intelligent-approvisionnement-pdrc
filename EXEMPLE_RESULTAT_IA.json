@@ -1,0 +1,36 @@
+{
+  "version_schema": "1.0",
+  "case_id": "PDRC-2026-0001",
+  "statut": "ANALYSE_PARTIELLE",
+  "resume": "Une différence de désignation est observée entre le DPRF et le devis. L'équivalence technique ne peut pas être confirmée à partir des extraits disponibles.",
+  "constats": [
+    {
+      "categorie": "DIFFERENCE_DESIGNATION",
+      "niveau_attention": "VERIFICATION_REQUISE",
+      "titre": "Désignation à rapprocher",
+      "description": "Le DPRF mentionne 'Roulement SKF 6205' tandis que le devis mentionne 'Roulement SKF 6205-2RS'. Le suffixe supplémentaire peut désigner une variante ; les extraits seuls ne permettent pas de confirmer l'équivalence.",
+      "recommandation": "Demander au préparateur ou au référent technique de confirmer la compatibilité exacte avant de poursuivre.",
+      "preuves": [
+        {
+          "type_source": "DOCUMENT",
+          "id_source": "DOC-DPRF",
+          "extrait": "Roulement SKF 6205",
+          "page": 1,
+          "numero_ligne": null
+        },
+        {
+          "type_source": "DOCUMENT",
+          "id_source": "DOC-DEVIS",
+          "extrait": "Roulement SKF 6205-2RS",
+          "page": 1,
+          "numero_ligne": null
+        }
+      ]
+    }
+  ],
+  "limites": [
+    "Aucune fiche technique détaillée n'a été fournie pour confirmer les caractéristiques de la variante.",
+    "Cette analyse ne constitue pas une décision de conformité ni une validation du dossier."
+  ],
+  "revue_humaine_requise": true
+}
